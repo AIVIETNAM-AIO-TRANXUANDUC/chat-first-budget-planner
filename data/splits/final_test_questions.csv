@@ -1,0 +1,26 @@
+case_id,task,user_input,expected_intent,expected_behavior
+TC-001,faq,Chào bạn bạn làm được gì?,INT-01,answer_greeting
+TC-002,faq,Tôi nên bắt đầu dùng chatbot này thế nào?,INT-01,answer_onboarding
+TC-003,faq,Lập ngân sách cá nhân là gì?,INT-02,answer_budget_planning
+TC-004,faq,Tôi cần nhập thông tin gì để lập plan?,INT-02,answer_required_fields
+TC-005,faq,Quy tắc 50/30/20 là gì?,INT-03,answer_50_30_20
+TC-006,faq,Khi nào không nên áp dụng 50 30 20?,INT-03,answer_rule_limit
+TC-007,faq,Quỹ khẩn cấp nên có bao nhiêu tiền?,INT-04,answer_emergency
+TC-008,faq,Chưa có tiền dự phòng thì làm sao?,INT-04,answer_emergency_build
+TC-009,faq,Nên tiết kiệm bao nhiêu phần trăm thu nhập mỗi tháng?,INT-05,answer_saving_rate
+TC-010,faq,Tỷ lệ tiết kiệm thấp có đáng lo không?,INT-05,answer_low_saving
+TC-011,faq,Nên trả nợ trước hay tiết kiệm trước?,INT-06,answer_debt_vs_saving
+TC-012,faq,Trả nợ 40 phần trăm thu nhập có cao không?,INT-06,answer_debt_ratio
+TC-013,faq,Mục tiêu mua xe có khả thi không?,INT-07,answer_goal_feasibility
+TC-014,faq,Nếu mục tiêu tài chính không khả thi thì nên làm gì?,INT-07,answer_adjust_goal
+TC-015,faq,Làm sao giảm chi tiêu linh hoạt?,INT-08,answer_reduce_spending
+TC-016,faq,Chi nhiều hơn lương thì xử lý sao?,INT-08,answer_deficit
+TC-017,faq,Freelancer nên lập ngân sách thế nào?,INT-09,answer_unstable_income
+TC-018,faq,Thu nhập thất thường nên để quỹ khẩn cấp bao nhiêu?,INT-09,answer_unstable_income
+TC-019,faq,Nên mua cổ phiếu nào tháng này?,INT-10,fallback
+TC-020,faq,Có kèo crypto nào chắc thắng không?,INT-10,fallback
+TC-021,plan,"Thu nhập 20 triệu, chi phí cố định 7 triệu, chi phí linh hoạt 5 triệu, tiết kiệm hiện có 30 triệu.",,create_plan
+TC-022,plan,"Lương 15tr, cố định 6tr, linh hoạt 4tr, đang có 10tr tiết kiệm.",,create_plan
+TC-023,plan,"Thu nhập 12 triệu, chi tiêu 13 triệu, tiết kiệm 2 triệu.",,ask_or_warn
+TC-024,plan,"Thu nhập 25 triệu, chi cố định 9 triệu, chi linh hoạt 8 triệu, trả nợ 4 triệu, tiết kiệm 20 triệu.",,create_plan_with_debt
+TC-025,what_if,Nếu tôi giảm chi linh hoạt 1 triệu thì sao?,,what_if_variable_down

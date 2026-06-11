@@ -1,0 +1,1 @@
+"""Chatbox Budget Planner package."""
